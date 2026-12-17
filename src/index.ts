@@ -21,3 +21,5 @@ const port = process.env.PORT || 5002;
 app.listen(port, async () => {
     console.log('Utils endpoint running on port: ',port);
 })
+
+// docker run -d --name rabbitmq_container --hostname rabbitmq_hostname -e RABBITMQ_DEFAULT_USER=admin -e RABBITMQ_DEFAULT_PASS=admin123 -p 15672:15672 -p 5672:5672 rabbitmq:3-management
